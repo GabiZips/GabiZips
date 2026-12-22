@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 94" width="320" height="94" role="img">
+<title>Segundo quadrinho. A arte vira dois ícones redondos, um gato preto e outro branco.</title>
+<defs><pattern id="gzdots" width="4" height="4" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".94" fill="#040813" opacity=".5"/></pattern>
+<path id="gzstar" d="M0-15Q1-1 10 0Q1 1 0 15Q-1 1-10 0Q-1-1 0-15" fill="#f6eedb"/><g id="gzcats">
+<rect width="124" height="69" fill="#435a81"/>
+<rect width="124" height="69" fill="url(#gzdots)"/>
+<circle cx="63" cy="26" r="21" fill="#98afcc" opacity=".52"/>
+<path d="M68 8a15 15 0 1 0 9 25A16 16 0 0 1 68 8" fill="#eee8d6"/>
+<g fill="#eee8d6"><circle cx="27" cy="12" r="1.1"/><circle cx="83" cy="13" r="1.35"/><circle cx="103" cy="9" r="1.1"/><circle cx="15" cy="30" r="1.3"/><circle cx="50" cy="36" r="1"/><circle cx="112" cy="32" r="1"/></g>
+<path d="M0 47L9 34L26 49L48 31L67 46L89 29L100 46L119 32L124 40V69H0Z" fill="#253551"/>
+<path d="M0 52Q19 43 33 55T79 50T124 56V69H0Z" fill="#141f35"/>
+<path d="M14 69Q17 58 20 56Q10 49 16 34L15 17L27 27Q34 24 41 27L52 17L51 35Q58 49 47 55L53 69Z" fill="#090e18"/>
+<path d="M71 69L77 55Q66 49 73 35L72 17L83 27Q90 24 97 27L109 17L108 34Q114 49 104 56Q107 58 110 69Z" fill="#f7efd8"/>
+<g fill="#c1daf7"><path d="M22 40Q28 38 31 43Q24 47 22 40M41 43Q44 38 49 40Q47 47 41 43"/><path d="M35 47h4l-2 2z"/></g>
+<path d="M75 40Q81 38 84 43Q77 47 75 40M94 43Q97 38 102 40Q100 47 94 43M85 47h4l-2 2z" fill="#111728"/>
+<path d="M22 57Q34 63 46 57M78 57Q90 63 102 57" stroke="#769ed8" stroke-width="3" fill="none"/>
+<g fill="#eec477"><circle cx="36" cy="62" r="2.6"/><circle cx="88" cy="62" r="2.6"/></g>
+</g>
+</defs>
+
+<defs><clipPath id="gzleft"><circle cx="112" cy="47" r="35"/></clipPath><clipPath id="gzright"><circle cx="208" cy="47" r="35"/></clipPath></defs>
+<rect width="320" height="94" fill="#293955"/>
+<rect width="320" height="94" fill="url(#gzdots)"/>
+<g clip-path="url(#gzleft)"><use href="#gzcats" x="79" y="13"/></g><g clip-path="url(#gzright)"><use href="#gzcats" x="118" y="13"/></g>
+<g fill="none" stroke="#eae4d4" stroke-width="3"><circle cx="112" cy="47" r="35"/><circle cx="208" cy="47" r="35"/></g>
+<path d="M160 46C150 36 145 49 160 58C175 49 170 36 160 46Z" fill="#bed2fa"/>
+<path d="M69 23V6H85M69 71V88H85M251 23V6H235M251 71V88H235" fill="none" stroke="#c5d2e8" stroke-width="1.8"/>
+<use href="#gzstar" x="40" y="59"/><use href="#gzstar" x="279" y="30"/>
+<path d="M0 0H44L39 23H0Z" fill="#e7e1d2"/><text x="8" y="16" fill="#161923" font-family="monospace" font-size="13" font-weight="bold">02</text>
+
+</svg>

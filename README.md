@@ -1,34 +1,60 @@
-<div align="center">
-  <img src="./assets/banner-gravura.jpg" alt="Morte, de Sandman" width="100%" />
+<img src="./assets/perfil/capa.svg" width="100%" alt="Gabi Zanini — entre perguntas e possibilidades" />
 
-  <h1>Gabi Zanini</h1>
-  <p><em>entre perguntas e possibilidades</em></p>
-</div>
+<img align="right" width="26%" src="./assets/perfil/morte.svg" alt="Morte, de Sandman, sorrindo com o colar de ankh" />
 
-## Sobre mim
+### oi, eu sou Gabi.
 
-Sou estudante de Ciência da Computação na PUCRS e trabalho com engenharia de dados e DataOps, atuando na análise, construção e operação de fluxos de dados.
+Estudo Ciência da Computação na PUCRS e trabalho com engenharia de dados e DataOps.
 
-Gosto de estruturar projetos, investigar problemas e entender como sistemas e processos se conectam, com foco em automatizar pipelines e torná-los mais eficientes e confiáveis.
+Às vezes eu só quero trocar de icon. Aí vou procurar uma arte, salvo uma pasta inteira e acabo fazendo dois programas pra isso.
 
-## Tecnologias
+<br clear="all" />
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="" width="28" height="28" /> Python &nbsp;&nbsp;
-  <img src="./assets/sql.svg" alt="" width="28" height="28" /> SQL &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/apachespark/apachespark-original.svg" alt="" width="28" height="28" /> PySpark &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" alt="" width="28" height="28" /> Pandas &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/haskell/haskell-original.svg" alt="" width="28" height="28" /> Haskell &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/c/c-original.svg" alt="" width="28" height="28" /> C &nbsp;&nbsp;
-  <img src="./assets/assembly.svg" alt="" width="28" height="28" /> Assembly &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="" width="28" height="28" /> Java &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/linux/linux-original.svg" alt="" width="28" height="28" /> Linux &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="" width="28" height="28" /> Git &nbsp;&nbsp;
-</p>
+## Os tais programas
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GabiZips/findArts"><img src="./assets/perfil/artfinder.svg" width="100%" alt="Uma lupa encontra a arte de dois gatos numa pilha de fotos" /></a>
+      <p><strong><a href="https://github.com/GabiZips/findArts">ArtFinder&nbsp;↗︎</a></strong></p>
+      <p>Pra achar artes em várias fontes e guardar as favoritas em coleções.</p>
+      <a href="https://github.com/GabiZips/findArts/releases/latest">Baixar pra Windows e Android&nbsp;↓</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/GabiZips/matching-icon-cropper"><img src="./assets/perfil/matching-icon-cropper.svg" width="100%" alt="A mesma arte vira dois icons, um gato preto e um branco" /></a>
+      <p><strong><a href="https://github.com/GabiZips/matching-icon-cropper">Matching Icon Cropper&nbsp;↗︎</a></strong></p>
+      <p>Pra tirar dois icons da mesma arte e ver como ficam juntos. Até com GIF.</p>
+      <a href="https://github.com/GabiZips/matching-icon-cropper/releases/latest">Baixar pra Windows&nbsp;↓</a>
+    </td>
+  </tr>
+</table>
+
+## O que eu uso
+
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/GabiZips/GabiZips/main/assets/perfil/tecnologias-mobile.svg" />
+  <img width="100%" src="./assets/perfil/tecnologias.svg" alt="Dados: Python, SQL, PySpark e Pandas. Programação: Haskell, C, Assembly e Java. Ferramentas: Linux e Git." />
+</picture>
+
+## Coisas que eu amo
+
+<picture>
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/GabiZips/GabiZips/main/assets/perfil/selos-mobile.svg" />
+  <img width="100%" src="./assets/perfil/selos.svg" alt="Cowboy Bebop, Cyberpunk 2077, Shadow, Life is Strange, Tokyo Ghoul, Eternal Sunshine, Radiohead e My Chemical Romance" />
+</picture>
+
+<details>
+  <summary><strong>Lado B</strong> · tem uma fita aqui dentro.</summary>
+  <p>
+    <a href="https://www.thecure.com/clip/pictures-of-you/"><img width="130" src="./assets/perfil/fita.svg" alt="Fita cassete do The Cure" /></a>
+  </p>
+  <a href="https://www.thecure.com/clip/pictures-of-you/"><strong>The Cure · Pictures of You&nbsp;↗︎</strong></a><br />
+  Pra ouvir enquanto escolhe o icon.
+</details>
 
 ---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/GabiZips/GabiZips/main/assets/ankh.svg" alt="Ankh prateado" width="32" />
+  <img src="./assets/ankh.svg" alt="Ankh prateado" width="32" />
   <p><em>“Sem os momentos ruins, como você reconheceria os bons?”</em></p>
 </div>

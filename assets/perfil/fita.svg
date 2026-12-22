@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 88" width="140" height="88" role="img">
+<title>Lado B · The Cure</title>
+<style>
+@keyframes gztape{to{transform:rotate(360deg)}}
+.reel{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:no-preference){.reel{animation:gztape 5s linear infinite}}
+</style>
+
+<rect width="138" height="86" x="1" y="1" rx="6" stroke="#7e8fac" stroke-width="2" fill="#181e2b"/>
+<rect width="122" height="54" x="9" y="8" rx="4" fill="#e2ddcc"/>
+<path d="M9 35H131V56H9Z" fill="#7795c6"/><path d="M9 49H131" stroke="#364a71" stroke-width="4"/>
+<text x="17" y="25" fill="#0b1422" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="14">B · THE CURE</text>
+<rect x="25" y="30" width="90" height="27" rx="13" fill="#0b1019"/><rect x="55" y="37" width="30" height="13" fill="#76716f"/>
+<g class="reel"><circle cx="39" cy="43.5" r="8" fill="none" stroke="#e3dfd3" stroke-dasharray="5 3.38" stroke-width="5"/></g>
+<g class="reel"><circle cx="101" cy="43.5" r="8" fill="none" stroke="#e3dfd3" stroke-dasharray="5 3.38" stroke-width="5"/></g>
+<path d="M22 85L27 68H113L118 85Z" fill="#30394a" stroke="#788294"/><circle cx="40" cy="78" r="4" fill="#0c101b"/><circle cx="100" cy="78" r="4" fill="#0c101b"/>
+
+</svg>

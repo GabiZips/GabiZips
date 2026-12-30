@@ -36,22 +36,6 @@ Estudo Ciência da Computação na PUCRS e trabalho com engenharia de dados e Da
   <img width="100%" src="./assets/perfil/tecnologias.svg" alt="Dados: Python, SQL, PySpark e Pandas. Programação: Haskell, C, Assembly e Java. Ferramentas: Linux e Git." />
 </picture>
 
-## Coisas que eu amo
-
-<picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/GabiZips/GabiZips/main/assets/perfil/selos-mobile.svg" />
-  <img width="100%" src="./assets/perfil/selos.svg" alt="Cowboy Bebop, Cyberpunk 2077, Shadow, Life is Strange, Tokyo Ghoul, Eternal Sunshine, Radiohead e My Chemical Romance" />
-</picture>
-
-<details>
-  <summary><strong>Lado B</strong> · tem uma fita aqui dentro.</summary>
-  <p>
-    <a href="https://www.thecure.com/clip/pictures-of-you/"><img width="130" src="./assets/perfil/fita.svg" alt="Fita cassete do The Cure" /></a>
-  </p>
-  <a href="https://www.thecure.com/clip/pictures-of-you/"><strong>The Cure · Pictures of You&nbsp;↗︎</strong></a><br />
-  Pra ouvir enquanto escolhe o icon.
-</details>
-
 ---
 
 <div align="center">

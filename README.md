@@ -1,44 +1,26 @@
-<img src="./assets/perfil/capa.svg" width="100%" alt="Gabi Zanini — entre perguntas e possibilidades" />
+# Gabi Zanini
 
-<img align="right" width="26%" src="./assets/perfil/morte.svg" alt="Morte, de Sandman, sorrindo com o colar de ankh" />
-
-### oi, eu sou Gabi.
+oi, eu sou Gabi.
 
 Estudo Ciência da Computação na PUCRS e trabalho com engenharia de dados e DataOps.
 
-Às vezes eu só quero trocar de icon. Aí vou procurar uma arte, salvo uma pasta inteira e acabo fazendo dois programas pra isso.
-
-<br clear="all" />
-
-## Os tais programas
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/GabiZips/findArts"><img src="./assets/perfil/artfinder.svg" width="100%" alt="Uma lupa encontra a arte de dois gatos numa pilha de fotos" /></a>
-      <p><strong><a href="https://github.com/GabiZips/findArts">ArtFinder&nbsp;↗︎</a></strong></p>
-      <p>Pra achar artes em várias fontes e guardar as favoritas em coleções.</p>
-      <a href="https://github.com/GabiZips/findArts/releases/latest">Baixar pra Windows e Android&nbsp;↓</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/GabiZips/matching-icon-cropper"><img src="./assets/perfil/matching-icon-cropper.svg" width="100%" alt="A mesma arte vira dois icons, um gato preto e um branco" /></a>
-      <p><strong><a href="https://github.com/GabiZips/matching-icon-cropper">Matching Icon Cropper&nbsp;↗︎</a></strong></p>
-      <p>Pra tirar dois icons da mesma arte e ver como ficam juntos. Até com GIF.</p>
-      <a href="https://github.com/GabiZips/matching-icon-cropper/releases/latest">Baixar pra Windows&nbsp;↓</a>
-    </td>
-  </tr>
-</table>
-
-## O que eu uso
+## Tecnologias
 
 <picture>
   <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/GabiZips/GabiZips/main/assets/perfil/tecnologias-mobile.svg" />
   <img width="100%" src="./assets/perfil/tecnologias.svg" alt="Dados: Python, SQL, PySpark e Pandas. Programação: Haskell, C, Assembly e Java. Ferramentas: Linux e Git." />
 </picture>
 
----
+## Projetos em destaque
 
-<div align="center">
-  <img src="./assets/ankh.svg" alt="Ankh prateado" width="32" />
-  <p><em>“Sem os momentos ruins, como você reconheceria os bons?”</em></p>
-</div>
+### [ArtFinder](https://github.com/GabiZips/findArts)
+
+Aplicativo para buscar, baixar e organizar imagens de várias fontes. Oferece filtros por tags e coleções locais. Disponível para Windows (Rust) e Android (Kotlin e Jetpack Compose).
+
+[Guia de uso](https://github.com/GabiZips/findArts/blob/main/docs/guia.md) · [Downloads](https://github.com/GabiZips/findArts/releases/latest)
+
+### [Matching Icon Cropper](https://github.com/GabiZips/matching-icon-cropper)
+
+Aplicativo portátil para Windows que cria duas fotos de perfil a partir de uma mesma imagem. Permite ajustar os recortes, visualizar o resultado em tempo real e exportar GIFs animados. Desenvolvido com React e Electron.
+
+[Download para Windows](https://github.com/GabiZips/matching-icon-cropper/releases/latest)

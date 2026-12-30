@@ -1,26 +1,28 @@
 # Gabi Zanini
 
-oi, eu sou Gabi.
+**EN** · [PT-BR](./README.pt-BR.md)
 
-Estudo Ciência da Computação na PUCRS e trabalho com engenharia de dados e DataOps.
+Hi, I'm Gabi.
 
-## Tecnologias
+I study Computer Science at PUCRS and work in data engineering and DataOps.
+
+## Tech stack
 
 <picture>
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/GabiZips/GabiZips/main/assets/perfil/tecnologias-mobile.svg" />
-  <img width="100%" src="./assets/perfil/tecnologias.svg" alt="Dados: Python, SQL, PySpark e Pandas. Programação: Haskell, C, Assembly e Java. Ferramentas: Linux e Git." />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/GabiZips/GabiZips/main/assets/perfil/technologies-mobile.svg" />
+  <img width="100%" src="./assets/perfil/technologies.svg" alt="Data: Python, SQL, PySpark, and Pandas. Programming: Haskell, C, Assembly, and Java. Tools: Linux and Git." />
 </picture>
 
-## Projetos em destaque
+## Featured projects
 
 ### [ArtFinder](https://github.com/GabiZips/findArts)
 
-Aplicativo para buscar, baixar e organizar imagens de várias fontes. Oferece filtros por tags e coleções locais. Disponível para Windows (Rust) e Android (Kotlin e Jetpack Compose).
+Search, download, and organize artwork from multiple sources. ArtFinder supports tag filters and local collections, with apps for Windows (Rust) and Android (Kotlin and Jetpack Compose).
 
-[Guia de uso](https://github.com/GabiZips/findArts/blob/main/docs/guia.md) · [Downloads](https://github.com/GabiZips/findArts/releases/latest)
+[User guide](https://github.com/GabiZips/findArts/blob/main/docs/user-guide.en.md) · [Downloads](https://github.com/GabiZips/findArts/releases/latest)
 
 ### [Matching Icon Cropper](https://github.com/GabiZips/matching-icon-cropper)
 
-Aplicativo portátil para Windows que cria duas fotos de perfil a partir de uma mesma imagem. Permite ajustar os recortes, visualizar o resultado em tempo real e exportar GIFs animados. Desenvolvido com React e Electron.
+Create two matching profile pictures from a single image. This portable Windows app offers independent crops, a live preview, and animated GIF export. Built with React and Electron.
 
-[Download para Windows](https://github.com/GabiZips/matching-icon-cropper/releases/latest)
+[Download for Windows](https://github.com/GabiZips/matching-icon-cropper/releases/latest)
